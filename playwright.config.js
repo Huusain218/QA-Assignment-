@@ -19,12 +19,20 @@ export default defineConfig({
   /* Fail the build on CI if you accidentally left test.only in the source code. */
   forbidOnly: !!process.env.CI,
   /* Retry on CI only */
+<<<<<<< HEAD
   retries: process.env.CI ? 2 : 0,
+=======
+  retries:1,
+>>>>>>> 2639a3b33659657fab416b807773f2b987600308
   /* Opt out of parallel tests on CI. */
   workers: process.env.CI ? 1 : undefined,
   /* Reporter to use. See https://playwright.dev/docs/test-reporters */
   reporter: 'html',
+<<<<<<< HEAD
    timeout: 30_000,
+=======
+  timeout: 30_000,
+>>>>>>> 2639a3b33659657fab416b807773f2b987600308
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
   use: {
     /* Base URL to use in actions like `await page.goto('')`. */
@@ -35,7 +43,10 @@ export default defineConfig({
     headless: true,
     screenshot: 'only-on-failure',
     video: 'retain-on-failure',
+<<<<<<< HEAD
     slowMo: 400,
+=======
+>>>>>>> 2639a3b33659657fab416b807773f2b987600308
   },
 
   /* Configure projects for major browsers */
@@ -46,7 +57,10 @@ export default defineConfig({
     },
 
 
+<<<<<<< HEAD
 
+=======
+>>>>>>> 2639a3b33659657fab416b807773f2b987600308
     /* Test against mobile viewports. */
     // {
     //   name: 'Mobile Chrome',

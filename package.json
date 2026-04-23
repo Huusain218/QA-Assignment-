@@ -1,5 +1,9 @@
 {
+<<<<<<< HEAD
   "name": "neomtech-task2",
+=======
+  "name": "neomtech-assigment",
+>>>>>>> 2639a3b33659657fab416b807773f2b987600308
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
